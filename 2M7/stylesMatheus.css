@@ -1,0 +1,17 @@
+body {
+	background-color: black;
+	color:white;
+	}
+
+h1 {
+	color: white;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: white;
+	}
+
+strong {
+	background-color: gold;
+	}

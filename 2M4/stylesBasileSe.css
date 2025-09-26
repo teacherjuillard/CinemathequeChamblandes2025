@@ -1,0 +1,16 @@
+body {
+	background-color: darkred;
+	}
+
+h1 {
+	color: red;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: grey;
+	}
+
+strong {
+	background-color: bronze;
+	}

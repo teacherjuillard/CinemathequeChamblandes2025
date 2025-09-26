@@ -1,0 +1,16 @@
+body {
+	background-color: aliceblue;
+	}
+
+h1 {
+	color: grey;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: mediumpurple;
+	}
+
+strong {
+	background-color: linen;
+	}

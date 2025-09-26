@@ -1,0 +1,13 @@
+body{
+  background-color: pink;
+}
+h1 { color: blue;
+}
+body {
+  background-image: url(https://i.pinimg.com/736x/f1/e6/29/f1e6292ec218692450abf02070a695eb.jpg); /* Chemin vers votre image */
+  background-position: center; /* Centrer l'image */
+  background-size: 35%; /* Ajuster la taille pour qu'elle soit visible */
+}
+body {
+  color: blue; /* Ou une autre valeur pour le bleu comme #0000FF */
+}

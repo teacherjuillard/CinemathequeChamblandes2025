@@ -1,0 +1,23 @@
+body {
+	background-color: black;
+	}
+
+h1 {
+	color: red;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: red;
+	}
+
+strong {
+	background-color:black;
+	}
+.title {
+	color: #5C6AC4;
+}
+h3 {
+	font-variant: small-caps;
+	color: white;
+	}

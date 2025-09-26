@@ -1,0 +1,97 @@
+body {
+	background-color: white
+;
+	}
+
+h1 {
+	color: black;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: green;
+	}
+
+strong {
+	background-color: white;
+	}
+	/* Définition des polices */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Fond clair */
+    color: #333; /* Texte sombre pour la lisibilité */
+}
+
+/* Ajout d'une image de fond subtile */
+body {
+    background-image: url('https://www.example.com/film-background.jpg'); /* Ajoute ici l'URL d'une image de fond */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Styles du titre principal */
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: #fff; /* Couleur claire pour contraster avec le fond sombre */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* Ombre portée pour donner du relief */
+    margin-top: 20px;
+}
+
+/* Paragraphe général */
+p {
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 10px auto;
+    max-width: 800px;
+}
+
+/* Mise en forme des balises <strong> */
+strong {
+    font-weight: bold;
+    color: #e74c3c; /* Une couleur rouge dynamique pour attirer l'attention */
+}
+
+/* Styles pour l'image du film */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5); /* Ombre pour un effet de profondeur */
+}
+
+/* Style de l'iframe (bande-annonce) */
+iframe {
+    display: block;
+    margin: 30px auto;
+    border: 5px solid #333; /* Bordure sombre */
+    border-radius: 10px; /* Coins arrondis */
+}
+
+/* Ajout de marges autour des sections */
+section {
+    margin: 40px 0;
+}
+
+/* Styles pour les liens */
+a {
+    color: #3498db; /* Bleu clair */
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+a:hover {
+    color: #2ecc71; /* Changement de couleur au survol */
+}
+
+/* Définir un pied de page (footer) */
+footer {
+    text-align: center;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #333;
+    padding: 10px;
+}

@@ -1,0 +1,16 @@
+body {
+	background-color: lavender;
+	}
+
+h1 {
+	color: midnightblue;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: midnightblue;
+	}
+
+strong {
+	background-color: lightsteelblue;
+	}

@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(to bottom, #1e3c72, #2a5298); /* Gradient background */
+    font-family: Arial, sans-serif;
+    color: #ffffff; /* White text for contrast */
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    text-align: center; /* Center all text in the body */
+}
+
+h1 {
+    color: #00ff88; /* Neon green for Matrix vibe */
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-variant: small-caps;
+    color: #ffd700; /* Gold for section titles */
+    font-size: 1.8em;
+    margin-top: 20px;
+    border-bottom: 2px solid #ffd700;
+    padding-bottom: 5px;
+}
+
+strong {
+    background-color: rgba(255, 215, 0, 0.3); /* Semi-transparent gold background */
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+img {
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #00ff88;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+}
+
+iframe {
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+}
+
+a {
+    color: #00ff88;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffd700; /* Gold on hover */
+    text-decoration: underline;
+}
+
+/* Card-like container for content */
+body > * {
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent dark background */
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 800px;
+    margin: 0 auto 20px auto; /* Center card with bottom margin for spacing */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    text-align: center; /* Ensure all content inside card is centered */
+}

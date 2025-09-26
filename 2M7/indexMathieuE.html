@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>JOKER - Univers Glitch</title>
+
+    <!-- Police gothique -->
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        @font-face {
+            font-family: 'Borg';
+            src: url('Borg.ttf') format('truetype');
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #ff0000;
+            font-family: 'Borg', monospace, sans-serif;
+            overflow-x: hidden;
+            cursor: url('https://cur.cursors-4u.net/cursors/cur-11/cur1005.cur'), auto;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-image: url("https://media.tenor.com/3v1Mrmd2U5QAAAAd/tv-static-noise.gif");
+            opacity: 0.07;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: overlay;
+        }
+
+        h1, h2 {
+            font-family: 'UnifrakturCook', cursive;
+            color: #ff0000;
+            text-shadow: 2px 2px #000, -2px -2px #600;
+            animation: glitchText 2s infinite;
+            position: relative;
+            font-size: 3em;
+            text-transform: uppercase;
+        }
+
+        h1::before, h2::before {
+            content: '▓▒░ ';
+        }
+
+        h1::after, h2::after {
+            content: ' ░▒▓';
+        }
+
+        @keyframes glitchText {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px) rotate(-0.5deg); }
+            40% { transform: translate(2px, -2px) rotate(0.5deg); }
+            60% { transform: translate(-1px, 1px) skew(0.5deg); }
+            80% { transform: translate(1px, -1px) skew(-0.5deg); }
+        }
+
+        h2 {
+            border: 2px dashed #ff0000;
+            padding: 10px;
+            margin-top: 30px;
+            background: repeating-linear-gradient(
+                45deg,
+                #0a0a0a,
+                #0a0a0a 10px,
+                #1c1c1c 10px,
+                #1c1c1c 20px
+            );
+        }
+
+        p, strong {
+            font-size: 1.2em;
+            color: #ff0000;
+            background-color: rgba(10, 0, 0, 0.2);
+            padding: 10px;
+            margin-bottom: 15px;
+            border-left: 4px solid #ff0000;
+            transition: transform 0.5s ease, opacity 0.5s ease;
+        }
+
+        .scroll-distort {
+            will-change: transform, opacity;
+        }
+
+        a {
+            color: #000;
+            background: #ff0000;
+            padding: 6px 10px;
+            font-weight: bold;
+            font-family: monospace;
+            border: 2px dotted #ff0000;
+            display: inline-block;
+            margin: 8px 0;
+            text-transform: uppercase;
+            animation: flicker 1.5s infinite alternate, glitchLink 1s infinite;
+        }
+
+        @keyframes flicker {
+            0% { opacity: 0.8; transform: skewX(-1deg); }
+            50% { opacity: 0.5; transform: skewX(1deg); }
+            100% { opacity: 0.9; transform: skewX(-2deg); }
+        }
+
+        @keyframes glitchLink {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(1px); }
+            66% { transform: translateX(-1px); }
+            100% { transform: translateX(0); }
+        }
+
+        img {
+            width: 360px;
+            border: 4px double #ff0000;
+            filter: grayscale(80%) contrast(220%) brightness(50%) saturate(400%);
+            image-rendering: pixelated;
+            animation: glitchImage 3s infinite;
+            margin: 20px 0;
+        }
+
+        @keyframes glitchImage {
+            0% { transform: scale(1) translate(0, 0); }
+            25% { transform: scale(1.02) translate(-2px, 1px) rotate(0.5deg); }
+            50% { transform: scale(0.98) translate(2px, -2px) rotate(-0.5deg); }
+            75% { transform: scale(1.01) translate(-1px, 2px); }
+            100% { transform: scale(1) translate(0, 0); }
+        }
+
+        iframe {
+            border: 3px solid #ff0000;
+            filter: grayscale(100%) contrast(200%);
+            margin-top: 20px;
+            width: 100%;
+            max-width: 560px;
+        }
+
+        .drift-text {
+            display: inline-block;
+            animation: drift 3s infinite alternate ease-in-out;
+        }
+
+        @keyframes drift {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(5px) rotate(0.5deg); }
+            100% { transform: translateX(-5px) rotate(-0.5deg); }
+        }
+
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🔊 Bruit parasite -->
+    <audio autoplay loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_72e9a12dc7.mp3?filename=tv-noise-113041.mp3" type="audio/mpeg">
+    </audio>
+
+    <p class="scroll-distort">Ce document a été réalisé par Matthieu Exartier</p>
+
+    <h1 class="drift-text">JOKER</h1>
+
+    <img src="https://www.cine-feuilles.ch/storage/app/uploads/public/5da/c11/977/5dac1197791a2632466124.jpg" alt="Affiche du film Joker" />
+
+    <h2>Informations générales</h2>
+    <strong class="scroll-distort">Année de Sortie :</strong> 2019<br/>
+    <strong class="scroll-distort">Réalisateur :</strong> Todd Phillips<br/>
+    <strong class="scroll-distort">Acteurs Principaux :</strong> Joaquin Phoenix<br />
+    <strong class="scroll-distort">Genre :</strong> Drame psychologique <br />
+
+    <h2>Résumé</h2>
+    <p class="scroll-distort">Un clown socialement incompétent à louer – Arthur Fleck aspire à devenir humoriste de stand-up tout en travaillant comme clown tenant une pancarte publicitaire. Il prend soin de sa mère, Penny Fleck, et à mesure qu'il en apprend davantage sur sa maladie mentale, il en apprend davantage sur son passé. Confronté à la négativité et au harcèlement de la société, il s'enfonce dans une spirale infernale, révélant ainsi la naissance de son alter ego, « Joker ».</p>
+
+    <h2>Bande-Annonce du Film</h2>
+    <iframe src="https://www.youtube.com/embed/t433PEQGErc?si=SsCkSlMGu89sfm8F" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+
+    <h2>Sources des informations et médias</h2>
+    <a href="https://share.google/images/sD2YEOVB1SXXTAhJJ">Affiche</a><br />
+    <a href="https://youtu.be/t433PEQGErc?si=EcfaHtTxNrSZAwDI">Bande annonce</a>
+
+    <!-- 💣 JavaScript Chaos -->
+    <script>
+        // Effet scroll distortion
+        const distort = () => {
+            const elements = document.querySelectorAll('.scroll-distort');
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const offset = window.scrollY || window.pageYOffset;
+                const distortion = Math.sin((rect.top + offset) / 100) * 5;
+                el.style.transform = `translateX(${distortion}px) skewX(${distortion / 10}deg)`;
+                el.style.opacity = 0.85 + Math.cos((rect.top + offset) / 200) * 0.15;
+            });
+        }
+
+        window.addEventListener('scroll', distort);
+        window.addEventListener('load', distort);
+
+        // Tremblements de l'écran
+        setInterval(() => {
+            if (Math.random() > 0.95) {
+                document.body.style.transform = 'translate(' + (Math.random() * 10 - 5) + 'px, ' + (Math.random() * 10 - 5) + 'px)';
+                setTimeout(() => {
+                    document.body.style.transform = '';
+                }, 100);
+            }
+        }, 200);
+
+        // Flash rouge rapide
+        function flashRed() {
+            const flash = document.createElement('div');
+            flash.style.position = 'fixed';
+            flash.style.top = 0;
+            flash.style.left = 0;
+            flash.style.width = '100vw';
+            flash.style.height = '100vh';
+            flash.style.backgroundColor = 'rgba(255, 0, 0, 0.2)';
+            flash.style.zIndex = 999999;
+            document.body.appendChild(flash);
+            setTimeout(() => flash.remove(), 100);
+        }
+
+        setInterval(() => {
+            if (Math.random() > 0.96) flashRed();
+        }, 300);
+
+        // Désintégration du texte
+        const driftChars = () => {
+            document.querySelectorAll('.scroll-distort').forEach(el => {
+                const chars = el.innerText.split('').map(char => {
+                    const span = document.createElement('span');
+                    span.textContent = char;
+                    span.style.display = 'inline-block';
+                    span.style.transform = `translate(${Math.random()*2 - 1}px, ${Math.random()*2 - 1}px)`;
+                    span.style.transition = 'transform 0.2s ease';
+                    return span.outerHTML;
+                }).join('');
+                el.innerHTML = chars;
+            });
+        }
+
+        setInterval(driftChars, 1000);
+    </script>
+
+</body>
+</html>

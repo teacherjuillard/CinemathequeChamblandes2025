@@ -1,0 +1,20 @@
+body {
+	background-color:  black; 
+	
+  color: white;
+
+  font-family:  Sans-Serif;
+}
+  
+h1 {
+	color: #ADD8E6;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: #ADD8E6;
+	}
+
+strong {
+	background-color: black;
+	}

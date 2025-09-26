@@ -1,0 +1,16 @@
+body {
+	background-color:white;
+	}
+
+h1 {
+	color: pink ;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color:pink;
+	}
+
+strong {
+	background-color: white;
+}

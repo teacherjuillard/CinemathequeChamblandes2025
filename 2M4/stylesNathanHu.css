@@ -1,0 +1,21 @@
+body {
+	background-color:black;
+	}
+
+h1 {
+	color: white;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: white;
+	}
+	
+p {
+  color: white;
+}
+
+strong {
+	background-color: black;
+	color: white;
+	}

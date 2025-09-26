@@ -1,0 +1,23 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC4;
+}
+
+body {
+	background-color: green;
+	}
+
+h1 {
+	color: brown;
+	}
+
+h2 {
+	font-variant: small-caps;
+	color: brown;
+	}
+
+strong {
+	background-color: brown;
+	}

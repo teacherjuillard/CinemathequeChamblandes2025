@@ -1,0 +1,18 @@
+body {
+  background-image: url("https://images.unsplash.com/photo-1661705969607-cde73828023d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Zm9uZCUyMGQnJUMzJUE5Y3JhbiUyMHRlcnJlfGVufDB8fDB8fHww");
+	background-color:skyblue;
+	color:grey;
+	}
+
+h1 {
+	color: blue;
+	}
+
+h2 {
+	font-variant:revert-layer;
+	color: white;
+	}
+
+strong {
+	background-color:white;
+	}

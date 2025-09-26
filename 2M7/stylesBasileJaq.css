@@ -1,0 +1,82 @@
+/* Style global */
+body {
+  background-color: pink
+  ;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+/* Texte du paragraphe auteur */
+p {
+  font-size: 0.9rem;
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Titres */
+h1, h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 40px;
+  border-bottom: 2px solid #616161;
+  padding-bottom: 8px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Image affiche */
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+/* Iframe vidéo */
+iframe {
+  display: block;
+  margin: 25px auto;
+  max-width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+/* Liens */
+a {
+  color: #757575;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #E0E0E0;
+  text-decoration: underline;
+}
+
+/* Texte en gras (strong) */
+strong {
+  color: #E0E0E0;
+}
+
+/* Remarque sur les sources */
+h2 + a:first-of-type {
+  margin-top: 10px;
+}
